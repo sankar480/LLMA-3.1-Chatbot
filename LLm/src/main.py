@@ -24,7 +24,7 @@ if "chat_history" not  in st.session_state:
     st.session_state.chat_history = []
 
 
-# streamlit page titile
+# streamlit page title 
 
 st.title("LLMA 3.1 Chatbot")
 
